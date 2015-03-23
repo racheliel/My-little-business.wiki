@@ -21,7 +21,9 @@ _summary:_
 For small business owners who wants to publish their business
 For fairs organizers who wants to find potential business that are interested in participating in the fair
  and costumers who are interested in buying/ordering a product or a service.
+
 The project "my little business" is a web application that contains all the little businesses and fairs in one place, such that small businesses can be found easily by new costumers, it can be contacted and compared with other small businesses, in addition, the business can find and register itself to future fairs all over the country.
+
 Unlike the yellow pages, our project can group all the fairs in one place, and it is possible to register to it easily and comfortably. The costumers can contact the business directly from the system in order to get price suggestions and details and don't have to call in order to get them.
 ***
 
