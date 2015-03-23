@@ -7,7 +7,7 @@ _Team Members:_
 | Michal Gisri  | michalgisri1991@gmail.com |[michalgi](https://github.com/michalgi)   |
 | Uriel Shani  | neturiels@gmail.com |[urielsh](https://github.com/urielsh)   |
 
-_ Foundation clients:_
+_Foundation clients:_
 
 | Founder | Business |
 |----------|--------------|
