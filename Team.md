@@ -25,7 +25,7 @@ With our platform and tools, a little business will be able to vary its potentia
 
 _Work method:_
 
- * Phone
+ * Cellphones
  * Github
  * Email
  * Group meetings
