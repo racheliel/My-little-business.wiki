@@ -7,11 +7,11 @@ Team Members:
 | Michal Gisri  | michalgisri1991@gmail.com |[michalgi](https://github.com/michalgi)   |
 | Uriel Shani  | neturiels@gmail.com |[urielsh](https://github.com/urielsh)   |
 
-| Foundation clients |
-|----------|-------------|---------------|
-| David Gabai  | Balloon Artist. |
+| Foundation clients | Business |
+|----------|--------------|
+| David Gabai  | Baloon Artist. |
 | Mazal Gisri  | Headdress designer. |
-| Ayelet Soaye  | Flower's Weaver . |
+| Ayelet Soaye  | Flower's Weaver - 'Koteret' . |
 
 About us:
 We are an ambitious group which believe little businesses are the basis of country's economy. 
