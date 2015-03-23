@@ -1,0 +1,1 @@
+We will share our code through "GitHub" a web-based hosting service for software development projects that use the Git revision control system. In addition we'll connect through e-mails, Dropbox and Facebook.
