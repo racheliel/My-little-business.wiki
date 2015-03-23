@@ -10,7 +10,7 @@
 ## _Work method:_
 
  * Cellphones
- * Github
+ * Gitter
  * Email
  * Group meetings
  * Team Viewer
