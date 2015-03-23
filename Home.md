@@ -22,3 +22,5 @@ _Link for chat:_
 ***
 
 _Other Links:_
+
+[Team](https://github.com/racheliel/My-little-business/wiki/Team)
