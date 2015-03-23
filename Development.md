@@ -1,7 +1,6 @@
 
 **Implementation of our project will be carried out by:**
 
- * C#.
  * Visual Studio.
  * Python.
  * Google Database.
