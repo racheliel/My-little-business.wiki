@@ -7,4 +7,9 @@ _Work method:_
  * Email
  * Group meetings
 
+|IN  | OUT     | 
+|----------|-------------|
 
+
+|UNRESOLVED   | 
+|----------|-------------|
