@@ -2,7 +2,7 @@
 
 _Work method:_
 
- * Phone
+ * Cellphones
  * Github
  * Email
  * Group meetings
