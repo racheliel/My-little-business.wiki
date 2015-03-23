@@ -29,8 +29,6 @@ Unlike the yellow pages, our project can group all the fairs in one place, and i
 
 _Additional content:_
 
-[Document](https://www.dropbox.com/s/tbodloo5v5zktvb/My%20little%20business.docx?dl=0)
-
 This project is performed as part of the software engineering course at the JCE. [se-class](https://github.com/jce-il/se-class/wiki)
 ***
 _Link for chat:_
@@ -44,3 +42,4 @@ _Other Links:_
 * [Inception](https://github.com/racheliel/My-little-business/wiki/Inception)
 * [Development](https://github.com/racheliel/My-little-business/wiki/Development)
 * [User Manual](https://github.com/racheliel/My-little-business/wiki/User-Manual)
+* [Document](https://www.dropbox.com/s/tbodloo5v5zktvb/My%20little%20business.docx?dl=0)
