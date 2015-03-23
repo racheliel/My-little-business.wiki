@@ -31,8 +31,9 @@ Unlike the yellow pages, our project can group all the fairs in one place, and i
 ***
 
 **_More information:_**
-[Document](https://www.dropbox.com/s/tbodloo5v5zktvb/My%20little%20business.docx?dl=0)
 
+[Document](https://www.dropbox.com/s/tbodloo5v5zktvb/My%20little%20business.docx?dl=0)
+[Presentation](https://www.dropbox.com/s/y1tmahe7kz4j61p/My%20little%20business%20%D7%9E%D7%A6%D7%92%D7%AA.pptx?dl=0)
 This project is performed as part of the software engineering course at the JCE.
  
 [course site.](https://github.com/jce-il/se-class/wiki)
