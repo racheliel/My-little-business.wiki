@@ -18,9 +18,9 @@ _A link to publish the product:_
 ***
 _summary:_
 
-For small business owners who wants to publish their business
-For fairs organizers who wants to find potential business that are interested in participating in the fair
- and costumers who are interested in buying/ordering a product or a service.
+Our project is made for small business owners who wants to publish their business,
+For fairs organizers who wants to find potential business that are interested in participating in the fair,
+and for costumers who are interested in buying/ordering a product or a service.
 
 The project "my little business" is a web application that contains all the little businesses and fairs in one place, such that small businesses can be found easily by new costumers, it can be contacted and compared with other small businesses, in addition, the business can find and register itself to future fairs all over the country.
 
