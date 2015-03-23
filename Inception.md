@@ -1,13 +1,13 @@
 ### **Inception**
 
-### _How to Work planned:_
+## _How to Work planned:_
 * Consultation group on the structure of the code and user interface
 * Division of labor between staff
 * Test each time that the parts of the work of the team come together and work well
 * Sample client presentation tadpoles
 * Receipt of customer comments and repair.
 
-### _Work method:_
+## _Work method:_
 
  * Cellphones
  * Github
@@ -27,16 +27,16 @@
 |Facebook advertising option for the business|
 |An option to see Google's map service for the business's location|
 
-### _Work process:_
+## _Work process:_
 1. Build a data base - a week.
 2. Construction methods of receiving / brings information to the data base - two weeks.
 3. The construction of the logic and methods according to the level of need - three weeks.
 4. The site design - two weeks.
 
-### _Risks:_
+## _Risks:_
 - Lack of punctuality.
 - Lack of customer's intention expectation.
 
-### _Dealing with risks:_
+## _Dealing with risks:_
 - Divide the work and each section to give a specific date for submission, take care that all team members will be on time and help each other.
 - Build a product easy to use as possible.
