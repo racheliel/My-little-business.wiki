@@ -33,7 +33,8 @@ This project is performed as part of the software engineering course at the JCE.
 ***
 _Link for chat:_
 
-[JOIN CHAT](https://gitter.im/jce-il/se-class/myLittleBusiness)
+<a href="https://gitter.im/jce-il/se-class/myLittleBusiness">![Foo](https://cloud.githubusercontent.com/assets/11423875/6784118/72d5f092-d186-11e4-8c86-4012ee59d85a.jpg)
+</a>
 ***
 
 _Other Links:_
