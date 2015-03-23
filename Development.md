@@ -20,4 +20,5 @@ Google python convention.
 
 ### **Diagram:**
 
+![diagram](https://cloud.githubusercontent.com/assets/11423633/6785701/ea3120a4-d18f-11e4-9193-db4b77c09c71.jpg)
 
