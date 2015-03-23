@@ -30,7 +30,8 @@ The project "my little business" is a web application that contains all the litt
 Unlike the yellow pages, our project can group all the fairs in one place, and it is possible to register to it easily and comfortably. The costumers can contact the business directly from the system in order to get price suggestions and details and don't have to call in order to get them.
 ***
 
-**_Additional content:_**
+**_More information:_**
+[Document](https://www.dropbox.com/s/tbodloo5v5zktvb/My%20little%20business.docx?dl=0)
 
 This project is performed as part of the software engineering course at the JCE.
  
@@ -46,4 +47,4 @@ This project is performed as part of the software engineering course at the JCE.
 * [Inception](https://github.com/racheliel/My-little-business/wiki/Inception)
 * [Development](https://github.com/racheliel/My-little-business/wiki/Development)
 * [User Manual](https://github.com/racheliel/My-little-business/wiki/User-Manual)
-* [Document](https://www.dropbox.com/s/tbodloo5v5zktvb/My%20little%20business.docx?dl=0)
+ 
