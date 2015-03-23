@@ -24,4 +24,5 @@ _Link for chat:_
 _Other Links:_
 
 * [Team](https://github.com/racheliel/My-little-business/wiki/Team)
+* [Inception](https://github.com/racheliel/My-little-business/wiki/Inception)
 * [User Manual](https://github.com/racheliel/My-little-business/wiki/User-Manual)
