@@ -1,4 +1,3 @@
-Technologies
 
 **Implementation of our project will be carried out by:**
 
@@ -18,4 +17,7 @@ Technologies
 **Coding Conventions:**
 
 Google python convention.
+
+### **Diagram:**
+
 
