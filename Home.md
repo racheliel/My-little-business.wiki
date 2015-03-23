@@ -2,21 +2,22 @@
 
  Repository for My-little-business Project
 
-# **Project Info**
+## **Project Info**
 
-# _Project name:_
+**_Project name:_**
+
 My-little-business
 ***
-# _Project logo:_
+**_Project logo:_**
 
 
 ![logo](https://cloud.githubusercontent.com/assets/11423875/6776163/db9b14a6-d143-11e4-8500-f9961a2b4ec1.jpg)
 ***
-# _A link to publish the product:_
+**_A link to publish the product:_**
 
 [Press here](http://semylittlebusiness.appspot.com/)
 ***
-# _summary:_
+**_summary:_**
 
 Our project is made for small business owners who wants to publish their business,
 For fairs organizers who wants to find potential business that are interested in participating in the fair,
@@ -27,7 +28,7 @@ The project "my little business" is a web application that contains all the litt
 Unlike the yellow pages, our project can group all the fairs in one place, and it is possible to register to it easily and comfortably. The costumers can contact the business directly from the system in order to get price suggestions and details and don't have to call in order to get them.
 ***
 
-# _Additional content:_
+**_Additional content:_**
 
 This project is performed as part of the software engineering course at the JCE. [se-class](https://github.com/jce-il/se-class/wiki)
 ***
@@ -35,7 +36,7 @@ This project is performed as part of the software engineering course at the JCE.
 </a>
 ***
 
-# _Other Links:_
+**_Other Links:_**
 
 * [Team](https://github.com/racheliel/My-little-business/wiki/Team)
 * [Inception](https://github.com/racheliel/My-little-business/wiki/Inception)
