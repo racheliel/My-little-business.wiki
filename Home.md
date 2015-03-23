@@ -25,4 +25,5 @@ _Other Links:_
 
 * [Team](https://github.com/racheliel/My-little-business/wiki/Team)
 * [Inception](https://github.com/racheliel/My-little-business/wiki/Inception)
+* [Development](https://github.com/racheliel/My-little-business/wiki/Development)
 * [User Manual](https://github.com/racheliel/My-little-business/wiki/User-Manual)
