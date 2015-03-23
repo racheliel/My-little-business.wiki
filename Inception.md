@@ -4,8 +4,8 @@
 * Consultation group on the structure of the code and user interface
 * Division of labor between staff
 * Test each time that the parts of the work of the team come together and work well
-* Sample client presentation tadpoles
-* Receipt of customer comments and repair.
+* Initial sample preparation and presentation.
+* Repair comments on the initial sample.
 
 ## _Work method:_
 
@@ -35,7 +35,7 @@
 
 ## _Risks:_
 - Lack of punctuality.
-- Lack of customer's intention expectation.
+- Difficulty for customer use.
 
 ## _Dealing with risks:_
 - Divide the work and each section to give a specific date for submission, take care that all team members will be on time and help each other.
