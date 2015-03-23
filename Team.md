@@ -7,7 +7,9 @@ Team Members:
 | Michal Gisri  | michalgisri1991@gmail.com |[michalgi](https://github.com/michalgi)   |
 | Uriel Shani  | neturiels@gmail.com |[urielsh](https://github.com/urielsh)   |
 
-| Foundation clients | Business |
+ Foundation clients:
+
+| Founder | Business |
 |----------|--------------|
 | David Gabai  | Baloon Artist. |
 | Mazal Gisri  | Headdress designer. |
