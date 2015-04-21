@@ -16,7 +16,7 @@ According to the costumer's demands that we will learn from this document, we wi
 
 ## [2. Deployment Diagrams] ()
 One UML diagram that describes the physical components such as Getting ready for our product and the type of interfaces between them.
-## [3.CRC Cards & Class Diagrams] ()
+## [3.CRC Cards & Class Diagrams] (https://github.com/racheliel/My-little-business/wiki/CRC-Cards-&-Class-Diagrams)
 CRC cards for main departments have identified your product, each list of responsibilities and relationships between them. Also a UML diagram showing the main links between departments.
 ## [4.Sequence Diagrams] ()
 Sequence diagram showing the interaction between different parts of the system while performing certain functionality.
