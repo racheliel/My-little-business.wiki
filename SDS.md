@@ -22,3 +22,18 @@ CRC cards for main departments have identified your product, each list of respon
 Sequence diagram showing the interaction between different parts of the system while performing certain functionality.
 ## [5. Persistence] (https://github.com/racheliel/My-little-business/wiki/Persistence)
 Description of how the data are stored in the system, the files will be created and what will be their structure.
+## 6.  Non Functional Requests
+
+Scalability: can be improved in accordance with the audit.
+Security and Permissions: sales fairs organizers can add fairs update, and delete only what is his own creation, a business owner can update its home page only, a client can only receive data and send his email to the business owner to get information from him.
+Compatibility: You can use any type of browsers.
+Easy to use: a simple interface that can be understood quickly.
+
+## 7. Risks Management
+
+|Risk| Level of effect| Probability|Avoidance|
+|----------|-------------|-------------|-------------|
+| The customer doesn't figure how to use the system| High risk|Possible | Simple interface and instruction manuals|
+|Unstable web service|Low|Possible||
+|Lack of cooperation on the part of business owners|High risk|Possible|We will have to interface be easy to post business owners themselves|
+|Lack of cooperation on the part of the organizers of the events Sales|High risk|Possible |We want interface that is easy sales fairs organizers it easy to publish information|
