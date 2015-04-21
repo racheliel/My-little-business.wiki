@@ -27,7 +27,8 @@ _________________________________________
 4. the user want to follow the updates of the business's owner (by sending him his e-mail) \ contacts him and then leaves a feedback on him – this feedback is saved in the database in order to show it in the business's owner page, all the clients can see the feedback.
 5. The database gives a success message
 6. the user can the feedback he has left.
+
 <br/> OR
-1.	Login – as a client who wants information on a sale fair.
-2.	The user gets in the page where there is a table ordered by schedule and location, all the sales fair who were published by the organizers appear in the table.
-3.	The user can see which business's owner registered himself to the fair.
+1. Login – as a client who wants information on a sale fair.
+2. The user gets in the page where there is a table ordered by schedule and location, all the sales fair who were published by the organizers appear in the table.
+3. The user can see which business's owner registered himself to the fair.
