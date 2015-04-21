@@ -14,7 +14,7 @@ According to the costumer's demands that we will learn from this document, we wi
 |Publication of feedback to the business|Site users can give feedback to the business they know, so that everyone can watch the feedbacks on the small businesses.|
 |Contact the organizers of trade fairs for businesses|Sales fairs organizers can contact small businesses directly via the website.|
 
-## [2. Deployment Diagrams] ()
+## [2. Deployment Diagrams] (https://github.com/racheliel/My-little-business/wiki/Deployment-Diagrams)
 One UML diagram that describes the physical components such as Getting ready for our product and the type of interfaces between them.
 ## [3.CRC Cards & Class Diagrams] (https://github.com/racheliel/My-little-business/wiki/CRC-Cards-&-Class-Diagrams)
 CRC cards for main departments have identified your product, each list of responsibilities and relationships between them. Also a UML diagram showing the main links between departments.
