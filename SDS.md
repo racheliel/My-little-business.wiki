@@ -37,3 +37,21 @@ Easy to use: a simple interface that can be understood quickly.
 |Unstable web service|Low|Possible||
 |Lack of cooperation on the part of business owners|High risk|Possible|We will have to interface be easy to post business owners themselves|
 |Lack of cooperation on the part of the organizers of the events Sales|High risk|Possible |We want interface that is easy sales fairs organizers it easy to publish information|
+
+## Product Documentation
+
+Login
+There are three registering types: 
+As an organizer, a business owner and a registered user.
+
+Manage Sales Fair – Fair-Sales organizer.
+•	Add-Remove event.
+•	Gather interested businesses details.   
+Manage Business Page – Business owner.
+•	Edit business information.
+•	Manage products.
+•	View business subscripted client details.
+•	View and share feedbacks.
+Manage business subscriptions – Registered User 
+•	Edit my subscriptions.
+•	Edit contact information.
