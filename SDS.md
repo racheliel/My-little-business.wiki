@@ -54,7 +54,7 @@ As an organizer, a business owner and a registered user.
 
 •	Edit business information.
 •	Manage products.
-•	View business subscripted client details.
+•	View business-subscripted clients.
 •	View and share feedbacks.
 
 **Manage business subscriptions** – _Registered User_ 
