@@ -2,15 +2,16 @@
 
 ## 1. Introduction & Capabilities
 
-We use this document preparation implementation of the project and clarification of customer expectations to what was on the site. According to customer specification we find out in this document, we know how to design it in a convenient and best customer.
+This document use us as a preparation for the implementation of the project and clearing the expectations of the client for what will be in the site.
+According to the costumer's demands that we will learn from this document, we will be able to know how to design the site in the most convenient way and in the best way for the costumer.
 
 |Capability| Description | 
 |----------|-------------|
-|Log in | There are 3 types of registered users online:<br/> 1.  little- business owner - so he can add to his business publications, sign up sales fairs and the like must be registered.<br/> 2. margn fairs Sales - must be registered to be able to post sales fairs.<br/> 3. Client \ consumer - to give feedback to the businesses, get email updates on small businesses \ fairs of interest and the like must be registered.<br/>*** Not registered user can only view information on the site have not beyond ***  |
-|publication a product to the business |Each business can publish its new product and information on the product, all site users can view them.|
-|publication sales Fair | All sales fairs organizers can publish sales fairs it organizes and details about the fair is that users of the site can be seen by.|
-|declined Sale|Every small business can sign up to the fair selling existing events list.|
-|publication feedback to the business|Site users can give feedback to the business they know, so that everyone can watch  feedback on small businesses.|
+|Log in | There are 3 types of registered users online:<br/>1. Little business owner – the user can add publications to his business and sign up to sales fairs, must be registered.<br/>2. Fairs Sales organizer - must be registered to be able to post sales fairs.<br/>3. Client \ consumer - to give feedback to the businesses, get email updates on small businesses \ fairs, must be registered.<br/>*** Not registered user can only view information on the site, nothing beyond *** |
+|Publication of a product to the business |Each business can publish its new product and information on the product, all site users can view them.|
+|Publication of sales Fair | All sales fairs organizers can publish sales fairs they organize and details about the fair that users of the site can see.|
+|Registration to a fair Sale|Every small business can sign up to the fair sale from the events list.|
+|Publication of feedback to the business|Site users can give feedback to the business they know, so that everyone can watch the feedbacks on the small businesses.|
 |Contact the organizers of trade fairs for businesses|Sales fairs organizers can contact small businesses directly via the website.|
 
 ## [2. Deployment Diagrams] ()
