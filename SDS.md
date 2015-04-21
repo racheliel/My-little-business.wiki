@@ -6,7 +6,7 @@ We use this document preparation implementation of the project and clarification
 
 |Capability| Description | Risk Level|
 |----------|-------------|-------------|
-|Log in | There are 3 types of registered users online: 1.  little- business owner - so he can add to his business publications, sign up sales fairs and the like must be registered. 2. margn fairs Sales - must be registered to be able to post sales fairs. 3. Client \ consumer - to give feedback to the businesses, get email updates on small businesses \ fairs of interest and the like must be registered.*** Not registered user can only view information on the site have not beyond ***  |Critical |
+|Log in | There are 3 types of registered users online:<br/> 1.  little- business owner - so he can add to his business publications, sign up sales fairs and the like must be registered.<br/> 2. margn fairs Sales - must be registered to be able to post sales fairs.<br/> 3. Client \ consumer - to give feedback to the businesses, get email updates on small businesses \ fairs of interest and the like must be registered.<br/>*** Not registered user can only view information on the site have not beyond ***  |Critical |
 |publication a product to the business |Each business can publish its new product and information on the product, all site users can view them.|Critical |
 |publication sales Fair | All sales fairs organizers can publish sales fairs it organizes and details about the fair is that users of the site can be seen by.|Critical  |
 |declined Sale|Every small business can sign up to the fair selling existing events list.|Critical |
