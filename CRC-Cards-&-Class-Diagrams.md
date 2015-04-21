@@ -1,1 +1,29 @@
-soon
+## CRC Cards
+
+### Class name: FairsUser
+
+|Responsibilities | Collaborators| 
+|----------|-------------|
+|Upload new sales Fair||
+|Update existing sales Fair||
+|Delete Fair sale canceled||
+|View the sales fairs||
+
+### Class name: businessUser
+
+|Responsibilities | Collaborators| 
+|----------|-------------|
+|Upload a new product||
+|Update existing product details||
+|Delete an existing product||
+|Adding Fair Sale to the list of fairs which the user follows||
+|View all products||
+
+### Class name: CustomerUser
+
+|Responsibilities | Collaborators| 
+|----------|-------------|
+|Adding Fair Sale to the list of fairs which the user follows||
+|Add a business to the business list which the user follows||
+
+##  Class Diagrams
