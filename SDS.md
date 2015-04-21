@@ -18,7 +18,7 @@ According to the costumer's demands that we will learn from this document, we wi
 One UML diagram that describes the physical components such as Getting ready for our product and the type of interfaces between them.
 ## [3.CRC Cards & Class Diagrams] (https://github.com/racheliel/My-little-business/wiki/CRC-Cards-&-Class-Diagrams)
 CRC cards for main departments have identified your product, each list of responsibilities and relationships between them. Also a UML diagram showing the main links between departments.
-## [4.Sequence Diagrams] ()
+## [4.Sequence Diagrams] (https://github.com/racheliel/My-little-business/wiki/Sequence-Diagrams)
 Sequence diagram showing the interaction between different parts of the system while performing certain functionality.
 ## [5. Persistence] ()
 Description of how the data are stored in the system, the files will be created and what will be their structure.
