@@ -1,1 +1,1 @@
-![deployment diagram](https://www.dropbox.com/s/kprt8lcg77uyecc/deployment%20diagram.jpg?dl=0)
+![deployment diagram](https://cloud.githubusercontent.com/assets/11423633/7260115/7bc2fe24-e870-11e4-9d89-5a5315a96071.jpg)
