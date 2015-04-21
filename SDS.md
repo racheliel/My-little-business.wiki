@@ -40,18 +40,18 @@ Easy to use: a simple interface that can be understood quickly.
 
 ## Product Documentation
 
-Login
-There are three registering types: 
-As an organizer, a business owner and a registered user.
+|Login|
+|There are three registering types: |
+|As an organizer, a business owner and a registered user.|
 
-Manage Sales Fair – Fair-Sales organizer.
-•	Add-Remove event.
-•	Gather interested businesses details.   
-Manage Business Page – Business owner.
-•	Edit business information.
-•	Manage products.
-•	View business subscripted client details.
-•	View and share feedbacks.
-Manage business subscriptions – Registered User 
-•	Edit my subscriptions.
-•	Edit contact information.
+|Manage Sales Fair – Fair-Sales organizer.|
+|•	Add-Remove event.|
+|•	Gather interested businesses details.   |
+|Manage Business Page – Business owner.|
+|•	Edit business information.|
+|•	Manage products.|
+|•	View business subscripted client details.|
+|•	View and share feedbacks.|
+|Manage business subscriptions – Registered User |
+|•	Edit my subscriptions.|
+|•	Edit contact information.|
