@@ -7,7 +7,7 @@ According to the costumer's needs and demands found in this SDS, we will have id
 
 |Capability| Description | 
 |----------|-------------|
-|Log in | There are 3 types of registered users online:<br/>1. Little business owner – has permission adding publications to his business page and signing-up to sales fairs, must be registered.<br/>2. Fairs Sales organizer - posts sales fairs, must be registered .<br/>3. Client \ consumer - in order feedbacking businesses, getting email updates on either small businesses or fairs, must he be registered.<br/>*** un-registered user might only view some information on website, nothing beyond *** |
+|Log in | There are 3 types of registered users online:<br/>1. Little business owner – has permission adding publications to his business page and signing-up to sales fairs, must be registered.<br/>2. Fairs Sales organizer - posts sales fairs, must be registered .<br/>3. Client \ consumer - in order feedbacking businesses, getting email updates on either small businesses or fairs, must he be registered.<br/>*** guests may only view open information on website, nothing beyond *** |
 | Business product publication |Each business may publish its new product with it's information, all website users has permission to see them.|
 | Fair-Sales publication | All sales fairs organizers may publish sales fairs they organize and it's details, all website users has permission to see them.|
 | Fair-Sales registration|Every small business may sign up to a fair sale from the events list.|
