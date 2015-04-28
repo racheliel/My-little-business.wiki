@@ -15,3 +15,12 @@
 
 
 
+
+### Task Status:
+
+[visual tasks board](https://huboard.com/racheliel/My-little-business#/)
+
+[Tasks table](https://github.com/racheliel/My-little-business/issues?q=is%3Aopen+is%3Aissue)
+
+
+
