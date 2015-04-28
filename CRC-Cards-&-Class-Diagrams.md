@@ -27,6 +27,6 @@
 |Add a business to the business list which the user follows||
 
 ##  Class Diagrams
-![class](https://cloud.githubusercontent.com/assets/11423875/7260480/e3662ad6-e872-11e4-9ca5-bfdd551966b2.png)
+![crc](https://cloud.githubusercontent.com/assets/11423875/7372706/003318b4-edd1-11e4-933b-24d70323af8a.png)
 
 ![db](https://cloud.githubusercontent.com/assets/11423875/7260511/3855931a-e873-11e4-8d0b-24a07cfc4cbe.png)
