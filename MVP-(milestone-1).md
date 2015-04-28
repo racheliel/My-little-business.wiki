@@ -42,3 +42,23 @@ Description of how the data are stored in the system, the files will be created 
 
 
 One UML diagram that describes the physical components such as Getting ready for our product and the type of interfaces between them.
+
+### User Stories and testings
+
+In this round we will implement the following user stories, detailed on our [SRS](https://github.com/racheliel/My-little-business/wiki/SRS) page:
+
+US9:
+
+login, Registered user can log in using email and password
+
+US7: 
+
+sign up, You can sign up to the system as a three types of customers:
+
+1. Sales Fair organizer
+
+2. Business Owner
+
+3. Customer
+
+### Summaries
