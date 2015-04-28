@@ -52,14 +52,14 @@ The new version will appear at our page under 'master' branch.
  
 The version number depends on the milestone we'll have during the new version development
 
-List of bugs and how to work on them-
+### List of bugs and how to work on them-
 
-* Enter to list of bugs in [Product Backlog] under the label Bug
+* Enter to list of bugs in [Product Backlog](https://github.com/racheliel/My-little-business/issues?q=is%3Aopen+is%3Aissue) under the label Bug
 * Update in [project task board] you are working on bug with specify the bug itself and with "In progress" label.
-* Update in [Product Backlog] that you are assigned to the bug.
+* Update in [Product Backlog](https://github.com/racheliel/My-little-business/issues?q=is%3Aopen+is%3Aissue) that you are assigned to the bug.
 * When you finish the work on the bug Update the bug label to "done" in [project task board].
 
 
-Project Documentetion
+### Project Documentetion
 
 The source code will be document with commends for every source file and every method.
