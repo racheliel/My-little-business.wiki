@@ -31,8 +31,14 @@
 
 ### Diagrams required for this round:
 
-[# Persistence](https://github.com/racheliel/My-little-business/wiki/Persistence)
+[Persistence](https://github.com/racheliel/My-little-business/wiki/Persistence)
+
+
+
 Description of how the data are stored in the system, the files will be created and what will be their structure.
 
-[# Deployment Diagram](https://github.com/racheliel/My-little-business/wiki/Deployment-Diagrams)
+[Deployment Diagram](https://github.com/racheliel/My-little-business/wiki/Deployment-Diagrams)
+
+
+
 One UML diagram that describes the physical components such as Getting ready for our product and the type of interfaces between them.
