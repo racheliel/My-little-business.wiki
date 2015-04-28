@@ -55,9 +55,9 @@ The version number depends on the milestone we'll have during the new version de
 ### List of bugs and how to work on them-
 
 * Enter to list of bugs in [Product Backlog](https://github.com/racheliel/My-little-business/issues?q=is%3Aopen+is%3Aissue) under the label Bug
-* Update in [project task board] you are working on bug with specify the bug itself and with "In progress" label.
+* Update in [visual tasks board](https://huboard.com/racheliel/My-little-business#/) you are working on bug with specify the bug itself and with "In progress" label.
 * Update in [Product Backlog](https://github.com/racheliel/My-little-business/issues?q=is%3Aopen+is%3Aissue) that you are assigned to the bug.
-* When you finish the work on the bug Update the bug label to "done" in [project task board].
+* When you finish the work on the bug Update the bug label to "done" in [visual tasks board](https://huboard.com/racheliel/My-little-business#/).
 
 
 ### Project Documentetion
