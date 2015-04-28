@@ -22,5 +22,9 @@
 
 [Tasks table](https://github.com/racheliel/My-little-business/issues?q=is%3Aopen+is%3Aissue)
 
+### Implementation evaluation plan
 
-
+ 
+1. Learning the Google Datastore- easy, can take up to 4 days
+2. Realization of sign up- medium, can take up to 5 days
+3. Creating login page- medium, can take up to 5 days
