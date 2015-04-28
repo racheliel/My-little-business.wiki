@@ -4,11 +4,20 @@
 2. Scheduling of the project.
 3. Study the development tools, and who to use 
 
-### [Product Backlog]()
 
-### [Prototype]()
+### Product Backlog
 
-### [milestones](https://github.com/racheliel/My-little-business/milestones)
+ [**Product Backlog**](https://github.com/racheliel/My-little-business/issues?q=is%3Aopen+is%3Aissue)
+
+
+### Prototype
+
+[**Prototype**]()
+
+
+### milestones
+
+[**milestones**](https://github.com/racheliel/My-little-business/milestones)
 
 ### Version Control
 
