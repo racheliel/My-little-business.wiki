@@ -16,7 +16,7 @@ There are three registering types: As an organizer, a business owner and a regis
 
 ### Reporting a new bug or feature request
 
-If you have faced a bug in our project and no one else appears to have reported it, please feel free to inform us in: [MyLittleBusinessSite@gmail.com]
+If you have faced a bug in our project and no one else appears to have reported it, please feel free to inform us in: MyLittleBusinessSite@gmail.com
 
 The following bugs are known and are under investigation:
 
