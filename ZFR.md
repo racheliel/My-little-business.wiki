@@ -28,7 +28,7 @@
 [MVP](https://github.com/racheliel/My-little-business/milestones/milestone%201%20:%20MVP)
 
 ### Prototype
-[My Little Bussines prototype version]()
+[My Little Bussines prototype version](http://my-little-business.appspot.com/)
 
 ### Task planning for next round
 
