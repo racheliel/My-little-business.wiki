@@ -15,7 +15,7 @@ My-little-business
 
 **_A link to publish the product:_**
 
-<a href="http://semylittlebusiness.appspot.com/">![Foo](https://cloud.githubusercontent.com/assets/11423875/6786267/fd009b34-d193-11e4-84ff-4a96ba33f950.jpg)
+<a href="http://my-little-business.appspot.com/">![Foo](https://cloud.githubusercontent.com/assets/11423875/6786267/fd009b34-d193-11e4-84ff-4a96ba33f950.jpg)
 </a>
 
 ***
