@@ -34,21 +34,23 @@
 
 1. Michal -
  
-   primary task: Login page implementation. 
+   Primary task: Login page implementation. 
 
-   secound task: help DB creation.
+   Secound task: help DB creation.
 
 2. Racheli - 
 
-   primary task: DB creation.
+   Primary task: DB creation.
 
 3. Uriel -
 
-   primary task: Sign-up implementation. 
+   Primary task: Sign-up implementation. 
                
-   secound task: help DB creation.
+   Secound task: help DB creation.
 
-4. Hanni -  Project Leader.
+4. Hanni -  
+
+   Primary task: baby daughter.
 
 
 ### Diagrams required for this iteration:
