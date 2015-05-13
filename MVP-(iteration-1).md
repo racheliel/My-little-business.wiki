@@ -28,6 +28,12 @@
 2. Sign up implementation- medium, can take up to 5 days
 3. Login page creation- medium, can take up to 5 days
 
+### GTD
+1. Michal Gisri - 
+2. Racheli Alkeslase -
+3. Uriel Shani - 
+4. Hanni Gabai - 
+
 ### Diagrams required for this iteration:
 
 [Persistence](https://github.com/racheliel/My-little-business/wiki/Persistence)
