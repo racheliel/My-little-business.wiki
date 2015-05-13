@@ -21,14 +21,14 @@
 
 [Tasks table](https://github.com/racheliel/My-little-business/issues?q=is%3Aopen+is%3Aissue)
 
-### Implementation evaluation plan
+### Implement evaluation plan
 
  
 1. Google Datastore Expertee - easy, can take up to 4 days
 2. Sign up implementation- medium, can take up to 5 days
 3. Login page creation- medium, can take up to 5 days
 
-### Diagrams required for this round:
+### Diagrams required for this iteration:
 
 [Persistence](https://github.com/racheliel/My-little-business/wiki/Persistence)
 
