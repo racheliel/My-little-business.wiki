@@ -32,15 +32,23 @@
 
 ### GTD
 
-[1. Michal Gisri] primary task: Login page implementation. 
-                  secound task: help DB creation.
+1. Michal -
+ 
+   primary task: Login page implementation. 
 
-[2. Racheli Alkeslase] primary task: DB creation.
+   secound task: help DB creation.
 
-[3. Uriel Shani] primary task: Sign-up implementation. 
-                 secound task: help DB creation.
+2. Racheli - 
 
-[4. Hanni Gabai]  Parental leave.
+   primary task: DB creation.
+
+3. Uriel -
+
+   primary task: Sign-up implementation. 
+               
+   secound task: help DB creation.
+
+4. Hanni -  Project Leader.
 
 
 ### Diagrams required for this iteration:
