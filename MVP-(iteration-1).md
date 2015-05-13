@@ -1,7 +1,7 @@
 ### Round Goals
 
-1. Learning the Google Datastore - Creating a database and link it to the site
-2. Realization of sign up - Realize the option to register
+1. Expertising Google Datastore - Create database and connect it to website.
+2. Sign up implementation.
 
   **by 3 types of users:** 
 
@@ -11,8 +11,7 @@
 
                            3. Customer
 
-3. Creating login page -  Realize the option to access the site with the email and password
-
+3. Create a login page -  implement site access with email and password.
 
 
 
@@ -25,9 +24,9 @@
 ### Implementation evaluation plan
 
  
-1. Learning the Google Datastore- easy, can take up to 4 days
-2. Realization of sign up- medium, can take up to 5 days
-3. Creating login page- medium, can take up to 5 days
+1. Google Datastore Expertee - easy, can take up to 4 days
+2. Sign up implementation- medium, can take up to 5 days
+3. Login page creation- medium, can take up to 5 days
 
 ### Diagrams required for this round:
 
@@ -35,17 +34,17 @@
 
 
 
-Description of how the data are stored in the system, the files will be created and what will be their structure.
+Description of the system data storage, the files to be created and their structure pre-sight.
 
 [Deployment Diagram](https://github.com/racheliel/My-little-business/wiki/Deployment-Diagrams)
 
 
 
-One UML diagram that describes the physical components such as Getting ready for our product and the type of interfaces between them.
+A UML-diagram that describes the physical components such as Getting ready for our product and the type of interfaces between them.
 
 ### User Stories and testings
 
-In this round we will implement the following user stories, detailed on our [SRS](https://github.com/racheliel/My-little-business/wiki/SRS) page:
+In this round we will implement the following User Stories, to be found at [SRS](https://github.com/racheliel/My-little-business/wiki/SRS):
 
 US9:
 
