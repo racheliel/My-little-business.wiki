@@ -32,8 +32,8 @@
 
 ### GTD
 
-||[1. Michal Gisri] | primary task: Login page implementation.| |
-                  secound task: help DB creation.||
+|[1. Michal Gisri] | primary task: Login page implementation.| 
+                  secound task: help DB creation.|
 
 ||[2. Racheli Alkeslase] | | primary task: DB creation.||
 
