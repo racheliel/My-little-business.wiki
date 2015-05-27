@@ -1,10 +1,24 @@
-Goals:
+###Iteration Goals and detailes 
 
-*Register application for small business owners and organizers of fairs sales via Facebook and Google API.
-*Create Datastore which is useful for the purpose of our service.
-*Add / Remove member.
+1. Register implementation - Register application via Facebook and Google API.
 
-results:
+2. Data-Base implementation - Create Datastore which fits our purpose.
 
-*The result is that you can log into the site using Google + or Facebook, it is easy for user to connect to and use.
-Currently we have implemented a user adding and removing user. .
+3. User's Edit implementation - Add / Remove member.
+ 
+
+###Implementation steps
+
+1. Learn using Google Datastore.
+
+2. Integrate Facebook&Google ID registration.
+
+3. Implement Add / Remove member.   
+
+
+###Results
+
+After the 2nd iteration it's possible to login into our website , Google Datastore DB is righfully saved with full expected functionality. Login part is implemented as well as the part of user add and remove, therefor we declare this 2nd iteration well achieved .
+
+
+###Task status:
