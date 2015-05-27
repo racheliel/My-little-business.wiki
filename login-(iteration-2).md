@@ -18,7 +18,26 @@
 
 ###Results
 
-After the 2nd iteration it's possible to login into our website , Google Datastore DB is righfully saved with full expected functionality. Login part is implemented as well as the part of user add and remove, therefor we declare this 2nd iteration well achieved .
+After the 2nd iteration it's possible to login into our website , Google Datastore DB is righfully saved with full expected functionality. Login part is implemented as well as the part of user add and remove, therefor 2nd iteration is to be declared as fully achieved.
 
 
 ###Task status:
+
+[Remaining tasks](https://github.com/racheliel/My-little-business/issues)
+
+[Huboard diagram]https://huboard.com/racheliel/My-little-business#/)
+
+###Relevant Diagrams:
+
+[Use Case](https://github.com/racheliel/My-little-business/wiki/SRS)
+
+[Deployment Diagram](https://github.com/racheliel/My-little-business/wiki/Deployment-Diagrams)
+
+[Sequence Diagram](https://github.com/racheliel/My-little-business/wiki/Sequence-Diagrams)
+
+[Peresistence](https://github.com/racheliel/My-little-business/wiki/Persistence)
+
+
+###Client Feedback:
+
+The clients are well pleased with the design and the UI.
