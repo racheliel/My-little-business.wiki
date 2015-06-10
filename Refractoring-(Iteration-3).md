@@ -12,8 +12,8 @@
 
 | # | TODO | Member |
 |---|------|--------| 
-|1.| implement a Subsite creation. | Racheli & Michal |
-|2.| implement a Sales-Fair creation. | Hanni & Uriel |
+|1.| Implement a Subsite creation. | Racheli & Michal |
+|2.| Implement a Sales-Fair creation. | Hanni & Uriel |
 |3.| Implement business's Sales-fair submition , including email message pop-up. | Racheli & Michal |    
 |4.| UI partially translated | Hanni & Uriel |
 
