@@ -1,6 +1,6 @@
 ### **Welcome to the My-little-business wiki!**
 
- Repository for My-little-business Project
+ Repository the My-little-business Project
 
 ## **Project Info**
 **_Project name:_**
