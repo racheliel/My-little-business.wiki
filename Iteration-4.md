@@ -2,6 +2,7 @@
 
 | #  | Goals | Details |
 |----|-------|---------|
+| 0. | Technology conversion | Convert website to .NET |
 | 1. | Business subsite creation | A Business Owner is able to submit his own subsite, edit text and upload pictures. |
 | 2. | Sales-Fair creation | A Sales-Fair Orginizer is able to innitiate and post a new Sales-Fair. |
 | 3. | Business's Sales-fair submition | A Business Owner is able to submit a posted Sales-Fair and a submition email to the Sales-fair orginizer pops-up. | 
@@ -9,9 +10,7 @@
 | 5. | Create and edit fairs. | A sales-orginizer is able to post and edit a fair. |
 | 6. | Search a Sales-Fair and business.  | A user is able to find fairs and businesses using the search engine. |
 | 7. | Client's feedback. | A client is able to deliver and post his opinion about the business service quality. |
-| 8. | Favorites implementation. ||   
-   
-
+| 8. | Favorites implementation. | A client is able to pick his favorites |
 
 ###Team members job's split. 
 
