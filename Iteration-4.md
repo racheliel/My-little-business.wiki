@@ -16,14 +16,13 @@
 
 | # | TODO | Member |
 |---|------|--------| 
-|1.| Implement a Subsite creation. | Racheli & Michal |
-|2.| Implement a Sales-Fair creation. | Hanni & Uriel |
-|3.| Implement business's Sales-fair submition , including email message pop-up. | Racheli & Michal |    
-|4.| UI partially translated | Hanni & Uriel |
+|1.| Final closure Presentation | Uriel & Michal |
+|2.| Tests and debugging to a final release  | Hanni & Racheli |
+|3.| Final langauge editting | Uriel & Michal |    
 
 ###Results
 
-After the 3rd iteration a client's business subsite is fully implementable, a Sales-Fair creation and submition are enabled. UI hebrew translate is yet ongoing. therefor 3rd iteration is to be well declared as done. 
+After the 4rd iteration a client's business subsite is fully implementable, a Fair creation and submition are enabled. '.NET' implementation is done. Therefor 4rd iteration is to be well declared as done. 
 
 ###Task status:
 
