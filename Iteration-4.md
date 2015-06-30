@@ -28,7 +28,7 @@ After the 4rd iteration a client's business subsite is fully implementable, a Fa
 
 [Remaining tasks](https://github.com/racheliel/My-little-business/issues)
 
-[Huboard diagram]https://huboard.com/racheliel/My-little-business#/)
+[Huboard diagram](https://huboard.com/racheliel/My-little-business#/)
 
 ###Relevant Diagrams:
 
