@@ -15,7 +15,7 @@ My-little-business
 
 **_A link to publish the product:_**
 
-<a href="http://mylittlebusiness.azurewebsites.net//">![Foo](https://cloud.githubusercontent.com/assets/11423875/6786267/fd009b34-d193-11e4-84ff-4a96ba33f950.jpg)
+<a href="www.rosh.co.il">![Foo](https://cloud.githubusercontent.com/assets/11423875/6786267/fd009b34-d193-11e4-84ff-4a96ba33f950.jpg)
 </a>
 
 ***
