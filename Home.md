@@ -15,7 +15,7 @@ My-little-business
 
 **_A link to publish the product:_**
 
-<a href="www.rosh.co.il">![Foo](http://www.rosh.co.il/)
+[LINK](http://www.rosh.co.il/)
 </a>
 
 ***
