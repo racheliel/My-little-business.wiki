@@ -22,12 +22,15 @@ CRC cards for main departments have identified your product, each list of respon
 Sequence diagram showing the interaction between different parts of the system while performing certain functionality.
 ## [5. Persistence] (https://github.com/racheliel/My-little-business/wiki/Persistence)
 Description of how the data are stored in the system, the files will be created and what will be their structure.
-## 6.  Non Functional Requests
 
-Scalability: can be improved in accordance with the audit.<br/>
-Security and Permissions: sales fairs organizers can add fairs update, and delete only what is his own creation, a business owner permitted updating its home page only, a client is permitted receiving data and contacting business owner.<br/>
-Compatibility: You can use any type of browsers.<br/>
+## 6.  Non Functional Requests
+*Verification will be by e-mail and password.
+*The password Encrypted using MD5.
+*The organization was based server Linux with WHM and Cpanel.
+Scalability: can be improved in accordance with the audit.
+Compatibility: You can use any type of browsers.
 Easy to use: a simple interface that can be understood quickly.
+
 
 ## 7. Risks Management
 
